@@ -3,7 +3,7 @@
 | ID | Requirement | Acceptance evidence |
 |---|---|---|
 | R-01 | Declarative product intent. A product states desired behavior without invoking a tool or process. | Equivalent inputs give equivalent normalized results. |
-| R-02 | Domain-neutral core. Domain-specific rules belong to profiles. | One core handles apparel, electronics and mechanical fixtures. |
+| R-02 | Domain-neutral core. Domain-specific rules belong to profiles. | One core handles the [smartphone, ultralight backpack and coordinated upper/lower garment cases](OWNER-ACCEPTANCE.md). |
 | R-03 | Vendor-neutral core. Named providers are optional bindings. | Swap synthetic providers without editing intent. |
 | R-04 | External objects. Geometry, parts, materials and process capabilities have typed versioned references. | Resolve all types and report missing references. |
 | R-05 | Selection policies. Represent required, optional, forbidden and automatic selection separately. | All four cases produce distinct expected outcomes. |
@@ -17,8 +17,8 @@
 | R-13 | Interoperability. Reuse standards where semantics can be preserved. | Mapping report identifies preserved and lossy fields. |
 | R-14 | Neutral governance. No mandatory organization-specific service or IP assumption. | Offline validation uses open specifications without service credentials. |
 | R-15 | Safety and quality. Express jurisdiction, date, evidence needs and authority; never imply certification. | Missing evidence or failed safety gate prevents approval classification. |
-| R-16 | Lifecycle. Represent repairability, end-of-life and recovery targets. | Mechanical example states independent repair and recycling requirements. |
-| R-17 | Cover whole-product redesign beyond fixed module selection. | Apparel fit/material and electronics enclosure/part arrangement vary from the same intent. |
+| R-16 | Lifecycle. Represent repairability, end-of-life and recovery targets. | Backpack example states independent repair and recycling requirements. |
+| R-17 | Cover whole-product redesign beyond fixed module selection. | Under changed requirements, show electronics enclosure and layout, backpack fabric and load-path choices, and fit/material choices across the garment set. |
 | R-18 | Keep parsing, reference resolution, synthesis, validation, optimization and downstream manufacture distinct. | Trace one input through each defined interface; no production actions. |
 | R-19 | Keep YAML separate from the versioned model. | Compare normalized model/IR for semantically equal inputs. |
 | R-20 | Publish stable governance, WBS, risks and evidence with decisions. | Repository readback, conformance reports and release notes linked by case/requirement ID. |
