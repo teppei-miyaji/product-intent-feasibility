@@ -1,0 +1,2 @@
+# Contributing
+External submissions are not yet being accepted pending copyright and contribution terms. Once opened, proposed changes should identify the affected requirement and scope, a reproducible case, supporting sources and any incomplete evidence. Do not include personal data, credentials, restricted third-party text or confidential designs. Bugs in examples do not imply real-world product safety findings.
