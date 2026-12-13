@@ -7,4 +7,4 @@ A specification declares requirements, permitted or prohibited components, quant
 
 Start with the [Charter](docs/project/CHARTER.md), [principles](docs/architecture/PRINCIPLES.md), [requirements](docs/project/REQUIREMENTS.md), [WBS](docs/project/WBS.md) and [prior art map](docs/research/PRIOR-ART.md). Work-in-progress documents and examples are not implementation requirements unless explicitly marked normative.
 
-Licensing is pending. This repository does not yet grant a general license for reuse or invite outside contributions.
+Specification prose and diagrams use CC BY 4.0. The reference implementation, machine-readable schemas and executable conformance tests use Apache-2.0. See [Licensing](LICENSE.md) for exact scope. Outside contributions are not yet open.
